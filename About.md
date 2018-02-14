@@ -29,16 +29,16 @@ Any time we're in red bar, a gen 1 miss (all moves have a 1/256 chance to miss),
 
 It's a means of RNG (random number generator) manipulation. It's a little complicated, but is also used by human runners. You can find a technical explanation on [PokemonSpeedRuns](http://wiki.pokemonspeedruns.com/index.php/Pok%C3%A9mon_Red/Blue/Yellow_DSum_Manipulation).
 
-5. Why does it walk behind Prof. Oak before talking to him?
+6. Why does it walk behind Prof. Oak before talking to him?
 
 Rival moves at half the player's speed. Walking behind costs 7 steps, but reduces Rival's distance by 4 (double this for his speed). This results in one fewer tile's worth of walking time, and is faster.
 
 A good rule of thumb whenever you see the bot doing something strange, but clearly intentional: it's because it's faster :)
 
-6. Why does it take a strange path through Viridian Forest?
+7. Why does it take a strange path through Viridian Forest?
 
 Many encounters in the forest actually can't give encounters, so it stays on these as much as possible. Therefore, an average Forest will only have 0-1 encounters.
 
-7. Why does the bot use the Center at full HP?
+8. Why does the bot use the Center at full HP?
 
 We use the Center to restore PP, and to set warp points for Dig. Usually the healing aspect is detrimental, because we lose red bar as a result.
