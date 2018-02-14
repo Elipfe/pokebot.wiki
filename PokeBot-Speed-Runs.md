@@ -82,3 +82,6 @@ The probability of stats are derived from the DV values, which describe the poss
 | Special  | 41 | 42 | 42 | 42 | 43 | 43 | 44 | 44 | 45 | 45 | 46 | 46 | 47 | 47 | 48 | 48 |
 
 If there's one thing to take away from these charts, it's that Nidoran's stats have differentiated much farther at level 23 than level 8. A Nidoran that appears perfect at level 8, may not be quite as promising by 23 after all.
+
+
+### credits to various sources. ;p
